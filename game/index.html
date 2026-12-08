@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b35">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' fill='%23f3e4c1' stroke='%23c25f47' stroke-width='3'/%3E%3Cpath d='m20 9 7 5-3 8h-8l-3-8zm-4 13-4 7 8 4 8-4-4-7' fill='%233f765b'/%3E%3C/svg%3E">
+  <title>Night Lantern FC — Lantern League</title>
+  <style>
+    :root { color-scheme: dark; font-family: Georgia, "Noto Serif SC", serif; background: #10252e; color: #fff2d3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 18px; background: radial-gradient(ellipse at 50% 0%, #31535a, #10252e 72%); }
+    main { width: min(1200px, 100%); }
+    .frame { position: relative; overflow: hidden; border: 2px solid #d7a65e; border-radius: 12px; box-shadow: 0 18px 60px #07151bcc, 0 0 0 7px #1d3940; background: #192f38; }
+    canvas { display: block; width: 100%; height: auto; aspect-ratio: 5 / 3; touch-action: manipulation; }
+    .caption { display: flex; justify-content: space-between; gap: 12px; padding: 13px 4px 0; color: #e5cda1; font: 12px/1.4 system-ui, sans-serif; letter-spacing: .06em; }
+    .caption strong { color: #ffcf79; font-weight: 700; }
+    @media (max-width: 620px) { body { padding: 8px; } .caption { font-size: 10px; } }
+  </style>
+</head>
+<body>
+  <main aria-label="Night Lantern FC football game">
+    <div class="frame"><canvas id="pitch" width="1200" height="720" aria-label="Football match"></canvas></div>
+    <div class="caption"><span><strong>Night Lantern FC</strong> · A late match beneath the town lamps</span><span>WASD / Arrows: Move · Space: Shoot · F: Pass · Q: Tackle · Shift: Sprint · E: Switch</span></div>
+  </main>
+  <script src="./src/game.js"></script>
+</body>
+</html>
