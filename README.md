@@ -47,6 +47,7 @@ These are unedited browser captures of the final English game, taken on December
 - `transcripts.tar.gz`: the official kit bundle of seven relevant Codex development and acceptance sessions.
 - `.makefun/owner.json`: the public wallet ownership claim, matched against the local make.fun signing wallet and the account's linked wallet.
 - `REPORT.md`: the local acceptance record, completed before publication.
+- `REPORT-submit.md`: the submission receipt, independent server status check, and pending blind-judging results.
 
 ## Build and check
 
